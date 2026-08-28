@@ -1,0 +1,18 @@
+Date and Time: Tue Aug 18 00:04:43 IST 2026
+Logged-in User: alexis
+Hostname: Devanshus-MacBook-Air.local
+Current Directory: /Users/alexis/Study/Fall2026/SL_CS699/assignments/assignment2
+Available Disk Space:
+Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s1s1   460Gi    12Gi   191Gi     6%    459k  2.0G    0%   /
+devfs            201Ki   201Ki     0Bi   100%     696     0  100%   /dev
+/dev/disk3s6     460Gi   3.0Gi   191Gi     2%       3  2.0G    0%   /System/Volumes/VM
+/dev/disk3s2     460Gi    10Gi   191Gi     6%    2.1k  2.0G    0%   /System/Volumes/Preboot
+/dev/disk3s4     460Gi   3.0Mi   191Gi     1%      65  2.0G    0%   /System/Volumes/Update
+/dev/disk1s2     500Mi   6.0Mi   482Mi     2%       1  4.9M    0%   /System/Volumes/xarts
+/dev/disk1s1     500Mi   6.0Mi   482Mi     2%      37  4.9M    0%   /System/Volumes/iSCPreboot
+/dev/disk1s3     500Mi   1.5Mi   482Mi     1%      98  4.9M    0%   /System/Volumes/Hardware
+/dev/disk3s5     460Gi   242Gi   191Gi    56%    2.4M  2.0G    0%   /System/Volumes/Data
+map auto_home      0Bi     0Bi     0Bi   100%       0     0     -   /System/Volumes/Data/home
+Available Memory:
+System Uptime:  0:04  up 2 days, 12:40, 3 users, load averages: 2.85 3.10 3.11

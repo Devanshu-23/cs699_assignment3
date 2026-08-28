@@ -1,0 +1,41 @@
+Currently logged in users
+alexis
+Currently Logged-in Users and their login times:
+alexis 11:25
+alexis 18:37
+alexis 19:16
+Number of Logged-in Users:
+       3
+User alexis:
+alexis
+is logged in
+The last 10 user logins:
+alexis     ttys001                         Sun 16 Aug 19:16   still logged in
+alexis     ttys000                         Sun 16 Aug 18:37   still logged in
+alexis     ttys000                         Sun 16 Aug 11:27 - 11:27  (00:00)
+alexis     ttys000                         Sat 15 Aug 22:19 - 22:19  (00:00)
+alexis     ttys000                         Sat 15 Aug 19:48 - 19:48  (00:00)
+alexis     console                         Sat 15 Aug 11:25   still logged in
+reboot time                                Sat 15 Aug 11:24
+shutdown time                              Sat 15 Aug 02:23
+alexis     ttys001                         Wed 12 Aug 23:05 - 23:05  (00:00)
+alexis     ttys000                         Wed 12 Aug 14:59 - 14:59  (00:00)
+unique users:
+
+alexis
+reboot
+root
+shutdown
+study
+wtmp
+Most recent logins:
+alexis     ttys001                         Sun 16 Aug 19:16   still logged in
+alexis     ttys000                         Sun 16 Aug 18:37   still logged in
+alexis     ttys000                         Sun 16 Aug 11:27 - 11:27  (00:00)
+alexis     ttys000                         Sat 15 Aug 22:19 - 22:19  (00:00)
+alexis     ttys000                         Sat 15 Aug 19:48 - 19:48  (00:00)
+alexis     console                         Sat 15 Aug 11:25   still logged in
+reboot time                                Sat 15 Aug 11:24
+shutdown time                              Sat 15 Aug 02:23
+alexis     ttys001                         Wed 12 Aug 23:05 - 23:05  (00:00)
+alexis     ttys000                         Wed 12 Aug 14:59 - 14:59  (00:00)
